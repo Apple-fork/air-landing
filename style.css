@@ -50,8 +50,18 @@ form input, form textarea {
   position: fixed; top: 0; right: -420px; width: 380px; height: 100%;
   background: #fff; padding: 24px; box-shadow: -4px 0 20px rgba(0,0,0,0.1);
   transition: right .3s; overflow-y: auto; z-index: 200;
+  
 }
 .cart-panel.open { right: 0; }
 .btn-close { position: absolute; top: 16px; right: 16px; font-size: 28px; border: none; background: none; cursor: pointer; }
 .cart-total { margin-top: 20px; font-size: 20px; font-weight: bold; }
 .footer { text-align: center; padding: 30px; color: #6b7c72; font-size: 14px; }
+
+.hero-img {
+  display: block;
+  max-width: 340px;
+  width: 100%;
+  margin: 20px auto 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
